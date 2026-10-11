@@ -1,6 +1,6 @@
 # John Turner
 
-**Product Security Leader | Secure AI & Edge Systems | Building Things That Actually Ship**
+**Product Security Leader | Secure AI & Edge Systems | Building Things That Ship**
 
 I design and secure complex, real-world systems — connected vehicles, IoT, mobile, cloud, and now AI agents. 
 
