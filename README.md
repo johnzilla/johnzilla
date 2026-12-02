@@ -6,7 +6,7 @@ I design and secure complex, real-world systems — connected vehicles, IoT, mob
 
 Currently a Product Security leader for a global premium consumer audio brand, where I drive security-by-design across hardware, firmware, apps, and cloud platforms. Previously built and scaled security programs at **Amazon** (Alexa Security/Fire TV), **Uber** (Bug Bounty + M&A), and **Ford** (Connected Vehicle Security and Red Teaming, Global Network Security).
 
-I believe security should accelerate delivery, not slow it down. That's why I ship practical open-source tools that tackle nasty problems in AI safety, agent compliance, cryptographic trust, and supply-chain security.
+I believe security should accelerate delivery, not slow it down. That's why I focus on building and shipping practical open-source tools that tackle nasty problems in AI safety, agent compliance, cryptographic trust, and supply-chain security.
 
 ### What I'm Building Now (Featured Projects)
 
