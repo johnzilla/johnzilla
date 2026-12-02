@@ -39,7 +39,7 @@ Open to collaboration on security tooling, especially anything that makes AI sys
 
 **Connect**  
 
-Currently based in Michigan, USA. Available for senior Product Security / Security Architecture leadership conversations.
+Currently based in Michigan, USA. Available for Product Security / Security Architecture leadership conversations.
 
 - [Personal Site](https://johnturner.com)  
 - [LinkedIn](https://www.linkedin.com/in/johnturner313)  
